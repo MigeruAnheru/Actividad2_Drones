@@ -78,11 +78,27 @@ drone_route_optimization/
 ├── instances/
 │   ├── instance_10.json
 │   ├── instance_15.json
-│   ├── instance_20.json
+│   └── instance_20.json
 │   └── instance_25.json
 ├── tests/
+│   ├── test_branch_bound.py
+│   ├── test_geometry.py
+│   ├── test_geo_heuristic.py
+│   ├── test_graph.py
+│   ├── test_metaheuristic.py
+│   ├── test_metrics.py
+│   ├── test_planner.py
+│   └── test_visibility.py
 ├── results/
+│   ├── environment.json
+│   ├── normalization.json
+│   ├── pareto_solutions.csv
+│   ├── raw_results.csv
+│   ├── raw_results.json
+│   ├── summary.csv
+│   └── summary.json
 ├── plots/
+│   └── 22 gráficas (PNG y SVG)
 ├── main.py
 ├── benchmark.py
 ├── generate_instances.py
