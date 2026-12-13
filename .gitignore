@@ -1,0 +1,31 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuracion del editor
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Resultados provisionales
+results/checkpoint.json
+results/last_run.json
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Cache de pruebas
+.pytest_cache/
+.coverage
